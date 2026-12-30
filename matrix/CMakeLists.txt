@@ -6,8 +6,8 @@ set(MAT_BUILD_TESTS OFF CACHE BOOL "Build the matrix unit tests")
 
 add_library(matrix STATIC
     Src/mat_mult.c
-    #Src/mat_trans.c
-    #Src/mat_arith.c
+    Src/mat_trans.c
+    Src/mat_arith.c
 )
 
 target_include_directories(matrix PUBLIC Inc)

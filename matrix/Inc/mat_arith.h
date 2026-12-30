@@ -1,0 +1,15 @@
+#ifndef MAT_ARITH_H
+#define MAT_ARITH_H
+
+#include "mat_types.h"
+
+/*
+ * out = a + b and out = a - b
+ *
+ * out may be a or b (e.g. a = a + b), but not a view of the same data with
+ * different strides
+ */
+mat_status_t mat_add(const mat_t *a, const mat_t *b, mat_t *out);
+mat_status_t mat_sub(const mat_t *a, const mat_t *b, mat_t *out);
+
+#endif /* MAT_ARITH_H */
