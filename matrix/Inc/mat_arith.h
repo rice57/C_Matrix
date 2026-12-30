@@ -11,5 +11,8 @@
  */
 mat_status_t mat_add(const mat_t *a, const mat_t *b, mat_t *out);
 mat_status_t mat_sub(const mat_t *a, const mat_t *b, mat_t *out);
+mat_status_t mat_scale(const mat_t *a, mat_real_t s, mat_t *out);
+mat_status_t mat_add_scale(const mat_t *a, const mat_t *b, mat_real_t s, mat_t *out);
+mat_status_t mat_sum_rows(const mat_t *a, mat_t *out);
 
 #endif /* MAT_ARITH_H */
