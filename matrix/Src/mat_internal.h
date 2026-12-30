@@ -1,6 +1,7 @@
 #ifndef MAT_INTERNAL_H
 #define MAT_INTERNAL_H
 
+// ngl just asked ai to refactor parts of code for me
 /* Helpers shared by the library's .c files. */
 
 #include "mat_types.h"

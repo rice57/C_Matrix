@@ -3,7 +3,7 @@
 
 #include <stddef.h>
 
-/* float by default, define MAT_USE_DOUBLE for double. */
+/* float by default */
 #ifdef MAT_USE_DOUBLE
 typedef double mat_real_t;
 #else
