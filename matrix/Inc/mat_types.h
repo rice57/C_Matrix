@@ -15,12 +15,13 @@ typedef enum
     MAT_OK = 0,
     MAT_ERR_NULL,   
     MAT_ERR_DIM,    /* dimensions are incompatible */
-    MAT_ERR_ALIAS   /* output shares its buffer with an input */
+    MAT_ERR_ALIAS,  /* output shares its buffer with an input */
+    MAT_ERR_ALLOC   /* out of memory */
 } mat_status_t;
 
 /*
- * No allocations: data points to a caller owned buffer. Element (r, c) is
- * data[r * rstr + c * cstr].
+ * data points to a caller owned buffer, or to memory from mat_create
+ * Element (r, c) is data[r * rstr + c * cstr].
  *
  * A normal (packed, row major) matrix has rstr = cols and cstr = 1
  *   Other strides give a view into existing data:

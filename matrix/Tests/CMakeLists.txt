@@ -13,3 +13,7 @@ add_test(NAME mat_trans COMMAND test_mat_trans)
 add_executable(test_mat_arith test_mat_arith.c)
 target_link_libraries(test_mat_arith PRIVATE matrix)
 add_test(NAME mat_arith COMMAND test_mat_arith)
+
+add_executable(test_mat_alloc test_mat_alloc.c)
+target_link_libraries(test_mat_alloc PRIVATE matrix)
+add_test(NAME mat_alloc COMMAND test_mat_alloc)
