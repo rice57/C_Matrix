@@ -37,11 +37,4 @@ typedef struct
     mat_real_t *data;
 } mat_t;
 
-/* Packed matrix over data, which must hold at least rows * cols elements. */
-static inline mat_t mat_init(size_t rows, size_t cols, mat_real_t *data)
-{
-    mat_t m = {rows, cols, cols, 1, data};
-    return m;
-}
-
 #endif /* MAT_TYPES_H */

@@ -5,6 +5,7 @@ set(MAT_USE_DOUBLE OFF CACHE BOOL "Use double instead of float for matrix elemen
 set(MAT_BUILD_TESTS OFF CACHE BOOL "Build the matrix unit tests")
 
 add_library(matrix STATIC
+    Src/mat_core.c
     Src/mat_mult.c
     Src/mat_trans.c
     Src/mat_arith.c
