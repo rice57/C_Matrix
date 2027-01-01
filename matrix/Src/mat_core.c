@@ -1,4 +1,5 @@
 #include <assert.h>
+#include <stdio.h>
 
 #include "mat_core.h"
 #include "mat_internal.h"
