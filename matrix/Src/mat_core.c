@@ -152,3 +152,15 @@ bool mat_approx_equal(const mat_t *a, const mat_t *b, mat_real_t tol)
     }
     return true;
 }
+
+void mat_print(const mat_t *m)
+{
+    for (size_t i = 0; i < m->rows; i++)
+    {
+        for (size_t j = 0; j < m->cols; j++)
+        {
+            printf("%g ", m->data[i * m->rstr + j * m->cstr]);
+        }
+        printf("\n");
+    }
+}

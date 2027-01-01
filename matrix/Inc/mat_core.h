@@ -31,5 +31,6 @@ mat_status_t mat_apply(const mat_t *a, mat_real_t (*fn)(mat_real_t), mat_t *out)
 mat_status_t mat_block(const mat_t *m, size_t r, size_t c, size_t rows, size_t cols, mat_t *out);
 
 bool mat_approx_equal(const mat_t *a, const mat_t *b, mat_real_t tol);
+void mat_print(const mat_t *m);
 
 #endif /* MAT_CORE_H */
